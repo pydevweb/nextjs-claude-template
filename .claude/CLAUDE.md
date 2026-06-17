@@ -15,6 +15,14 @@ Use `.claude/rules/` as the source of truth:
 - Handle loading, empty, error, disabled, and success states when relevant.
 - Validate with existing tooling when practical; never claim checks passed unless run.
 
+## Design System
+- Treat the root `DESIGN.md` file as the source of truth for the site's visual design.
+- Before creating or modifying UI, review `DESIGN.md` and apply its design tokens, including colors, typography, spacing, border radius, and component definitions.
+- Preserve the design language described in `DESIGN.md`: loud, playful, gaming-native, deep-indigo canvas, Blurple accents, electric green, vibrant magenta, generous rounded shapes, and Vazirmatn typography.
+- Prefer mapping `DESIGN.md` tokens into Tailwind classes or local design constants instead of hardcoding unrelated visual values.
+- New pages, components, layouts, and states should feel consistent with the `DESIGN.md` system unless the user explicitly asks for a different direction.
+- If an existing component conflicts with `DESIGN.md`, adjust it toward the design system while keeping accessibility, responsiveness, and code quality intact.
+
 ## Default Folders
 Follow existing conventions first:
 
